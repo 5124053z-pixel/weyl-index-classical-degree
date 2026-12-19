@@ -1,0 +1,38 @@
+{
+  "title": "Index and classical degree for endomorphisms of the second Weyl algebra",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Maeda, Akihiro"
+    }
+  ],
+  "description": "<p>Paper (9 pages), verification scripts and their output.</p><p>For an injective endomorphism of the second Weyl algebra A_2 over a field of characteristic zero, the division ring of fractions of A_2 is a left and a right vector space over that of the image; the two dimensions are the left and the right index. We consider two families of non-surjective endomorphisms of A_2: those built from pairs of ordinary differential operators with commutator one, depending on a polynomial g of degree d, which contain the first counterexample to the Dixmier conjecture for A_2, due to Kiselev; and those built from rational Legendrian curves, of the kind introduced by Petkov, depending on a curve gamma, a polynomial m and an integer n. We prove that for the first family both indices are equal to 2d, and for the second, when deg m &lt;= deg gamma, both are equal to n deg gamma, which is n(n+2) under the conditions of the existence theorem. In both cases this number is the degree of the classical map, the polynomial symplectic map of affine 4-space that the endomorphism quantizes. The upper bounds rest on the observation that the equations which invert the classical map hold for the operators as exact identities, without correction terms. As a consequence, the endomorphisms of the first family for different values of d are not related by composition with automorphisms of A_2.</p><p>Not refereed by a human expert; written proofs only, not formalized. Developed with the assistance of Claude (Anthropic).</p>",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "Dixmier conjecture",
+    "Weyl algebra",
+    "division ring",
+    "index",
+    "symplectic polynomial maps"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25404464",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25408765",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24897505",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ],
+  "notes": "The paper is licensed under CC BY 4.0; the scripts under the MIT licence."
+}

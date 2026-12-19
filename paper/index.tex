@@ -1,0 +1,594 @@
+\documentclass[11pt]{amsart}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1.15in]{geometry}
+\usepackage{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\Frac}{\operatorname{Frac}}
+\newcommand{\DD}{\mathbb{D}}
+\newcommand{\cA}{\mathcal{A}}
+\newcommand{\cD}{\mathcal{D}}
+
+\title[Index and classical degree for endomorphisms of $A_2$]{Index and classical degree for
+endomorphisms of the second Weyl algebra}
+\author{Akihiro Maeda}
+\date{Draft, 19 December 2026}
+
+\begin{document}
+
+\begin{abstract}
+Let $K$ be a field of characteristic zero. For an injective endomorphism $\varphi$ of the second
+Weyl algebra $A_2(K)$, the division ring of fractions of $A_2$ is a left and a right vector space
+over that of $\varphi(A_2)$; the two dimensions are the left and the right index of $\varphi$.
+We consider two families of non-surjective endomorphisms of $A_2$: those built from pairs of
+ordinary differential operators with commutator one, which contain the first counterexample to
+the Dixmier conjecture for $A_2$, due to Kiselev, and depend on a polynomial $g$ of degree $d$;
+and those built from rational Legendrian curves, of the kind introduced by Petkov, which depend
+on a curve $\gamma$, a polynomial $m$ and an integer $n$. We prove that for the first family both
+indices are equal to $2d$, and for the second, when $\deg m\le\deg\gamma$, both are equal to
+$n\deg\gamma$, which is $n(n+2)$ under the
+conditions of the existence theorem. In both cases this number is the degree of the classical
+map, the polynomial symplectic map of $\mathbb A^4$ that the endomorphism quantizes. The upper
+bounds rest on the observation that the equations which invert the classical map hold in the
+noncommutative setting as exact identities, without correction terms. As a consequence, the
+endomorphisms of the first family for different values of $d$ are not related by composition
+with automorphisms of $A_2$. All proofs are written proofs; none is formalized.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+
+Let $K$ be a field of characteristic zero and
+$A_2=A_2(K)$ the second Weyl algebra. The Dixmier conjecture for $A_2$ said that every
+endomorphism of $A_2$ is an automorphism. The first counterexample was given by Kiselev
+\cite{Ki}; a counterexample of a different kind was given by Petkov \cite{Pe}. We consider the
+following two families, which contain the first and a construction of the kind of the second:
+
+\begin{itemize}
+\item[(I)] \emph{Airy type} \cite{M1}. For a polynomial $g$ of degree $d$ with $g(0)=0$ there is
+an explicit pair $(P,Q)$ of differential operators in one variable with Laurent polynomial
+coefficients and $[P,Q]=\hbar$, and a lifting theorem \cite[Theorem~7.6]{M1} which, under
+conditions on some auxiliary data, produces an injective non-surjective endomorphism of $A_2$.
+Such endomorphisms exist for every $d\ge2$, and Kiselev's endomorphism is an instance with
+$d=2$.
+\item[(II)] \emph{Legendrian type} \cite{M3}. For a polynomial Legendrian immersion
+$\gamma\colon\mathbb A^1\to K^4$, a polynomial $m$ and integers $n\ge1$, $j\ge0$ satisfying a
+condition (H), there is an injective endomorphism of $A_2$ whose four images have order two; it is
+non-surjective for $n\ge2$ \cite[Theorems~3.2, 3.3]{M3}. Such data exist for every $j\ge0$ and $n\ge2j+3$, and then
+$\deg\gamma=n+2$. The construction was worked out in \cite{M3} after the example of Petkov
+\cite{Pe}, whose classical part and scalar constant agree with the case $n=4$, $j=0$.
+\end{itemize}
+
+For an injective endomorphism $\varphi$ of $A_2$ let $\DD=\Frac(A_2)$ and
+$\DD_\varphi=\Frac(\varphi(A_2))\subset\DD$. The \emph{right index} of $\varphi$ is the dimension
+of $\DD$ as a right vector space over $\DD_\varphi$, and the \emph{left index} is defined in the
+same way. Both are unchanged when $\varphi$ is composed on either side with an automorphism of
+$A_2$. Kiselev states that his endomorphism has index $4$ on both sides, with no intermediate
+division ring \cite{Ki}; we have not checked his proof. In \cite{M1}
+it was shown that the indices in family (I) are at least $2d$, and the upper bound was left open.
+
+\begin{theorem}\label{thm:I}
+Let $\varphi$ be an endomorphism of $A_2$ given by the lifting theorem of \cite{M1} for the pair
+attached to a polynomial $g$ of degree $d$ with $g(0)=0$. Then the left index and the right index
+of $\varphi$ are equal to $2d$.
+\end{theorem}
+
+\begin{theorem}\label{thm:II}
+Let $(\gamma,m,n,j,R)$ satisfy condition \textup{(H)} of \cite{M3}, and assume
+$\deg m\le N:=\deg\gamma$. Then the left index and the right index of the endomorphism of
+\cite[Theorem~3.2]{M3} are equal to $nN$. Under the conditions \textup{(C1)} of the existence
+theorem of \cite{M3} this number is $n(n+2)$.
+\end{theorem}
+
+Each endomorphism has a classical counterpart, a polynomial map
+$\Phi\colon\mathbb A^4\to\mathbb A^4$ with constant Poisson brackets (for family (I) the map of
+leading symbols with respect to a suitable grading; for family (II) the map that is quantized in
+\cite{M3}).
+
+\begin{theorem}\label{thm:deg}
+Under the hypotheses of Theorems~\ref{thm:I} and~\ref{thm:II}, in both families the degree of the classical map $\Phi$, that is, the degree of the field
+extension $K(\mathbb A^4)/\Phi^*K(\mathbb A^4)$, is equal to the index: $2d$ for family
+\textup{(I)} and $nN$ for family \textup{(II)}.
+\end{theorem}
+
+\begin{corollary}\label{cor:noneq}
+Let $\varphi$, $\varphi'$ be endomorphisms of family \textup{(I)} for polynomials of degrees
+$d\ne d'$. Then there are no automorphisms $\alpha,\beta$ of $A_2$ with
+$\varphi'=\alpha\circ\varphi\circ\beta$.
+\end{corollary}
+
+The values of the index are $4,6,8,\dots$ in family (I) and $15,24,35,\dots$ in family (II) under
+(C1). The index alone does not separate the two families: for instance $d=12$ and $n=4$ both
+give $24$.
+
+\subsection*{The mechanism}
+The lower bounds are obtained from leading symbols, as in \cite[Proposition~7.11]{M1}: if the leading
+symbols of some elements are linearly independent, so are the elements. This argument gives no upper bound, because the
+filtrations involved are not bounded below. The upper bounds come from a different source. The
+classical map is inverted by solving polynomial equations: in family (I) the equation
+\[
+  w\,q=g(s)+(p-s)\,h(s,p),\qquad s=p-w^2,
+\]
+of degree $2d$ in $w$, and in family (II) the equations $f_y(c)=0$, of degree $N$ in $c$, and
+$x^n f_y'(c)=1$. We show that these equations hold for the operators as exact identities
+(Proposition~\ref{prop:ids}, equation \eqref{eq:I3}; Proposition~\ref{prop:P}, equations
+\eqref{eq:P1} and \eqref{eq:P2}), once the factors are ordered suitably. The identities show that
+a finite set of monomials spans the large division ring over the small one. For $d=2$ this is,
+as far as we have read \cite{Ki}, the argument by which Kiselev bounds his index by $4$ (section
+``Where four comes from'' of \cite{Ki}, with a spanning set of four elements); three of his
+identities correspond to the case $d=2$ of \eqref{eq:I1}--\eqref{eq:I3}.
+
+\subsection*{What is not done}
+We do not determine the intermediate division rings; Kiselev states
+that there is none in his example \cite{Ki}. We say nothing on whether two endomorphisms with the same index are
+equivalent. We do not prove that the operators of Petkov \cite{Pe} coincide with those of
+\cite{M3} for some curve; so Theorem~\ref{thm:II} gives the index $24$ for the endomorphisms of
+\cite{M3} with $n=4$, $\deg\gamma=6$, and not, as it stands, for the endomorphism of \cite{Pe}.
+The paper \cite{Pe} shows that the image of that endomorphism lies in the fixed division ring of
+an involution.
+
+\subsection*{Status}
+The proofs were written in one day. Each of the two main
+arguments has been read once by an independent reader, and the manuscript as a whole once more;
+the readers are themselves AI systems. The errors and omissions they found are corrected in the
+text. No human expert has read the proofs. The identities of Propositions \ref{prop:ids} and \ref{prop:P}
+were checked by exact computation in examples (Section~\ref{sec:checks}). The results depend on
+\cite{M1} and \cite{M3}, whose proofs are also written proofs.
+
+\subsection*{Conventions}
+All division rings of fractions are Ore division rings of Noetherian domains. We use repeatedly
+the following elementary fact.
+
+\begin{lemma}\label{lem:span}
+Let $\DD$ be a division ring, $\DD_0\subset\DD$ a division subring, $S\subset\DD$ a subring such
+that every element of $\DD$ has the form $e^{-1}e'$ with $e,e'\in S$, and $M\subset\DD$ a right
+$\DD_0$-subspace of finite dimension with $1\in M$ and $SM\subset M$. Then $M=\DD$.
+\end{lemma}
+\begin{proof}
+For $e\in S$, $e\ne0$, left multiplication by $e$ is an injective right $\DD_0$-linear map
+$M\to M$, hence bijective; so $e^{-1}M\subset M$. For $e'\in S$ we have $e'=e'\cdot1\in M$, hence
+$e^{-1}e'\in M$.
+\end{proof}
+The same holds with left and right exchanged (for elements $e'e^{-1}$).
+
+\section{Airy type: an identity and the upper bound in one variable}\label{sec:one}
+
+Let $L$ be a field of characteristic zero and $\hbar\in L^\times$. Let
+$\cA=L[z,z^{-1}]\langle s\rangle$ with $[s,z]=\hbar$, and $E=\Frac(\cA)$. Let $g\in L[s]$ have
+degree $d\ge1$ and leading coefficient $a_d$, and put, as in \cite{M1},
+\[
+  W=z^{-1}g(s),\qquad P=W^2+s+\frac{\hbar}{2}z^{-1},\qquad
+  Q=z+\sum_{j=0}^{d-1}h_j(s)\,W\,P^j ,
+\]
+\[
+  h(s,\lambda)=\sum_{j}h_j(s)\lambda^j
+  =\sum_{k=0}^{d-1}\frac{2(k+1)}{2k+1}\,g^{[k+1]}(\lambda)\,(s-\lambda)^k ,
+\]
+where $g^{[m]}=g^{(m)}/m!$. Then $[P,Q]=\hbar$: this is proved in \cite[Section~6]{M1} in the
+algebra over $K[\hbar]$ with $\hbar$ an indeterminate and $g$ with indeterminate coefficients, and
+specializes to every field $L$ and $\hbar\in L^\times$. The polynomial $h$ has total
+degree $d-1$, so $\deg h_j\le d-1-j$, and the coefficient of $s^{d-1}$ in the polynomial $h_0$ is
+$\frac{2d}{2d-1}a_d$.
+
+\begin{proposition}\label{prop:ids}
+The following identities hold in $\cA$:
+\begin{align}
+  z&=Q-\sum_jh_j(s)\,W\,P^j, \label{eq:I1}\\
+  g(s)\,W-\sum_js\,h_j(s)\,W\,P^j&=zP-sQ+\frac{\hbar}{2}, \label{eq:I2}\\
+  W\,Q&=g(s)+\sum_jh_j(s)\,(P-s)\,P^j . \label{eq:I3}
+\end{align}
+\end{proposition}
+Identity \eqref{eq:I3} is the classical relation $wq=g(s)+(p-s)h(s,p)$ with $s$ written on the
+left and $P$ on the right; there is no term of higher order in $\hbar$.
+\begin{proof}
+\eqref{eq:I1} is the definition of $Q$. For \eqref{eq:I2}: $zW=g(s)$ and $zs=sz-\hbar$ give
+$zP=g(s)W+sz-\frac{\hbar}{2}$; now substitute \eqref{eq:I1} for $z$ in $sz$.
+
+For \eqref{eq:I3} we use the calculus of \cite[Section~3]{M1}, in its form with $\hbar$. In
+$\operatorname{End}_L(\cA)$ let $L_a$ be left multiplication by $a$, $\lambda$ right
+multiplication by $P$, and $U=L_s-\lambda$; write $c=L_{z^{-1}}$. For $p\in L[\lambda][u]$ let
+$\phi(p)=p(\lambda,U)$. Then $\phi(p)L_z=L_z\phi(p)+\hbar\,\phi(\partial_up)$, hence
+\begin{equation}\label{eq:cphi}
+  c\,\phi(p)=\phi(p)\,c+\hbar\,c\,\phi(\partial_up)\,c .
+\end{equation}
+Let $H(u)=h(\lambda+u,\lambda)$ and $\hat h_0=\phi(H)$, $\hat h_1=\phi(\partial_uH)$,
+$\hat g_0=L_{g(s)}$, $\hat g_1=L_{g'(s)}$; these commute with each other and with $U$, and
+$\hat h_0=2\hat g_1-2U\hat h_1$ \cite[(5), (7)]{M1}. For $x\in\cA$ we have $\hat h_0(x)=\sum_jh_j(s)\,x\,P^j$, so
+$Q=z+\hat h_0(W)$ and the right side of \eqref{eq:I3} is $g(s)-\hat h_0(U(1))$, because $U(1)=s-P$.
+
+Now $WQ=Wz+L_W\hat h_0L_W(1)$. First, $Wz=z^{-1}g(s)z=g(s)+\hbar z^{-1}g'(s)$. Next, $L_W=c\hat g_0$ and
+by \eqref{eq:cphi} $L_W\hat h_0=(\hat h_0+\hbar\,c\hat h_1)L_W$, so $L_W\hat h_0L_W(1)=(\hat h_0+\hbar\,c\hat h_1)(W^2)$. Since
+$W^2=P-s-\frac{\hbar}{2}z^{-1}=-U(1)-\frac{\hbar}{2}c(1)$,
+\[
+  (\hat h_0+\hbar\,c\hat h_1)(W^2)=-\hat h_0U(1)-\frac{\hbar}{2}\hat h_0c(1)-\hbar\,c\hat h_1U(1)
+  -\frac{\hbar^2}{2}c\hat h_1c(1).
+\]
+By \eqref{eq:cphi}, $\hat h_0c=c\hat h_0-\hbar\,c\hat h_1c$, so the terms with $\hbar^2$ cancel and the sum is
+$-\hat h_0U(1)-\hbar\,c\bigl(\tfrac12\hat h_0+U\hat h_1\bigr)(1)=-\hat h_0U(1)-\hbar\,c\hat g_1(1)
+=-\hat h_0U(1)-\hbar z^{-1}g'(s)$. Adding $Wz$ gives \eqref{eq:I3}.
+\end{proof}
+
+Let $F\subset E$ be the division subring generated by $L$, $P$ and $Q$.
+
+\begin{proposition}\label{prop:one}
+As a right $F$-vector space,
+\[
+  E=\sum_{i=0}^{d-1}\bigl(s^iF+s^iWF\bigr).
+\]
+In particular $\dim E_F\le2d$.
+\end{proposition}
+\begin{proof}
+Let $M_0$ be the right side. By \eqref{eq:I1} and $\deg h_j\le d-1$, $z\in M_0$.
+
+In \eqref{eq:I3} the left side lies in $WF\subset M_0$. On the right side the coefficient of
+$s^d$ is $a_d-\frac{2d}{2d-1}a_d=-\frac{a_d}{2d-1}\ne0$ (from $g(s)$ and from $-s\,h_0(s)$; for
+$j\ge1$, $\deg(s\,h_j)\le d-1$), and all other terms are of the form $s^iP^k$ with $i<d$. Hence
+$s^d\in M_0$.
+
+In \eqref{eq:I2} the coefficient of $s^dW$ on the left is again $-\frac{a_d}{2d-1}$, and the
+other terms on the left are of the form $s^iWP^k$ with $i<d$. On the right, $zP\in M_0$ and
+$sQ\in M_0$ (for $d=1$ by the previous paragraph). Hence $s^dW\in M_0$.
+
+So $sM_0\subset M_0$. From $zs^i=s^iz-i\hbar s^{i-1}$, $z\in M_0$ and $zW=g(s)$ we get
+$zs^iF\subset M_0$ and $zs^iWF\subset M_0$, so $zM_0\subset M_0$. Thus $M_0$ is stable under
+left multiplication by $S=L\langle s,z\rangle$ and contains $1$; every element of $E$ is
+$e^{-1}e'$ with $e,e'\in S$. By Lemma~\ref{lem:span}, $M_0=E$.
+\end{proof}
+
+Let $\alpha$ be the automorphism of $\cA$ with $\alpha(z)=z$,
+$\alpha(s)=s-\frac{\hbar}{2}z^{-1}$, and $\widetilde P=\alpha(P)$, $\widetilde Q=\alpha(Q)$, as
+in \cite[Section~6]{M1}. Let $\widetilde F=\alpha(F)$ be the division subring of $E$ generated by
+$L$, $\widetilde P$, $\widetilde Q$.
+
+\begin{corollary}\label{cor:tilde}
+$\dim E_{\widetilde F}\le2d$. If $L$ has an automorphism $\iota$ with $\iota(\hbar)=-\hbar$ that
+fixes the coefficients of $g$, then also $\dim{}_{\widetilde F}E\le2d$.
+\end{corollary}
+\begin{proof}
+The first statement is Proposition~\ref{prop:one} transported by $\alpha$. For the second, the
+map that fixes $z$ and $s$ and acts on $L$ by $\iota$ is an anti-automorphism $\tau$ of $\cA$.
+Since $\iota$ fixes the coefficients of $g$, \cite[Lemma~6.1]{M1} gives
+$\tau(\widetilde P)=\widetilde P$ and $\tau(\widetilde Q)=\widetilde Q$ (that lemma is an identity
+in the algebra over $K[\hbar]$ for $g$ with indeterminate coefficients, with
+$\tau(\hbar)=-\hbar$, and it specializes). So $\tau$ extends to an anti-automorphism of $E$ which maps
+$\widetilde F$ onto itself, and it turns a right spanning set into a left spanning set.
+\end{proof}
+Note that $\tau$ does not fix $P$ and $Q$ themselves; the order of the two steps (first $\alpha$,
+then $\tau$) matters.
+
+\section{Airy type: the index in \texorpdfstring{$A_2$}{A2}}\label{sec:lift}
+
+We use the notation of the lifting theorem \cite[Theorem~7.6]{M1}. Thus
+$A_2=K\langle x_1,x_2,\partial_1,\partial_2\rangle$, $z_0,\lambda_0\in K^\times$,
+\[
+  Z=z_0+x_1x_2,\quad f=x_1Z,\quad V=x_1^2\partial_1-(z_0+2x_1x_2)\partial_2,\quad
+  \sigma=\frac1{z_0}\Bigl(1-\frac{2x_1x_2}{z_0}\Bigr)\partial_1+\frac{4x_2^2}{z_0^2}\partial_2,
+\]
+$C=K[x_1,x_2]\langle V\rangle$, in which $f$ is central, and $\rho$ is the homomorphism
+$z\mapsto Z$, $s\mapsto\vartheta(Z)-\lambda_0^{-1}f^2V$, $\hbar\mapsto f^3/\lambda_0$, where
+$\vartheta\in K[Z]$, $\vartheta(0)=0$. For $g\in K[s]$ of degree $d\ge1$ with $g(0)=0$ and data
+$z_0,\lambda_0,\vartheta$ and $p_0,q_0,k_1\in K$ satisfying the hypotheses of the lifting
+theorem, the elements
+\[
+  a=\frac{\rho(\widetilde P)-p_0-k_1(\rho(\widetilde Q)-q_0)}{f^2},\qquad
+  b=\frac{\rho(\widetilde Q)-q_0}{f}
+\]
+lie in $C$, there is $\widehat D\in A_2$ with $\widehat D-\sigma\in C$, and
+\[
+  \varphi\colon\quad x_1\mapsto f,\quad\partial_1\mapsto\widehat D,\quad\partial_2\mapsto a,\quad
+  x_2\mapsto\lambda_0b
+\]
+is an injective, non-surjective endomorphism of $A_2$. We also use from the proof in \cite{M1}
+that $[\sigma,C]\subset C$ and $[\sigma,f]=1$.
+
+Let $L=K(f)$ and $\hbar=f^3/\lambda_0\in L$, and let $\cA$, $E$, $\widetilde F$ be as in
+Section~\ref{sec:one} for this $L$. Let $\mathcal C=C\otimes_{K[f]}L=L[Z^{\pm1}]\langle V\rangle$
+(see \cite[Section~7.3]{M1}), $E_1=\Frac(\mathcal C)\subset\DD=\Frac(A_2)$, and let $F_1\subset E_1$
+be the division subring generated by $L$, $a$ and $b$.
+
+\begin{lemma}\label{lem:rho}
+$\rho$ extends to an isomorphism of $L$-algebras $\cA\to\mathcal C$, which maps
+$\widetilde F$ onto $F_1$. Hence $\dim(E_1)_{F_1}\le2d$ and $\dim{}_{F_1}(E_1)\le2d$.
+\end{lemma}
+\begin{proof}
+$\cA$ is a free left $L[z^{\pm1}]$-module on the powers of $s$, and $\mathcal C$ is a free left
+$L[Z^{\pm1}]$-module on the powers of $V$. Since
+$\rho(s)^i=(-\lambda_0^{-1}f^2)^iV^i+(\text{terms of lower order in }V)$ and $f$ is invertible in
+$L$, $\rho$ is bijective. (This is the argument of Step~4 of the proof of the lifting theorem,
+with $\hbar_0=1$.) The division ring generated by $L$, $a$, $b$ is generated by $L$,
+$\rho(\widetilde P)$, $\rho(\widetilde Q)$. The bounds are Corollary~\ref{cor:tilde}; the
+automorphism $f\mapsto-f$ of $L$ sends $\hbar$ to $-\hbar$ and fixes $K$, which contains the coefficients of $g$.
+\end{proof}
+
+\begin{proposition}\label{prop:upper}
+The left and the right index of $\varphi$ are at most $2d$.
+\end{proposition}
+\begin{proof}
+Let $u_1,\dots,u_r$ ($r\le2d$) span $E_1$ as a right $F_1$-space. The derivation
+$\delta=[\widehat D,\,\cdot\,]$ of $\DD$ satisfies $\delta(C)\subset C$ (because
+$\widehat D-\sigma\in C$ and $[\sigma,C]\subset C$), $\delta(f)=1$, and
+$\delta(a)=\delta(b)=0$. Hence $\delta$ maps $\mathcal C$, $E_1$ and $F_1$ into themselves, and
+\[
+  R=\Bigl\{\sum_kr_k\widehat D^k:r_k\in F_1\Bigr\},\qquad
+  T=\Bigl\{\sum_ke_k\widehat D^k:e_k\in E_1\Bigr\}
+\]
+are subrings of $\DD$ with $T=\sum_iu_iR$. Since $f$, $a$, $\lambda_0b$, $\widehat D$ lie in
+$\varphi(A_2)$, we have $R\subset\DD_\varphi$.
+
+We claim $A_2\subset T$. Indeed $x_1,x_2,V\in C$ and $\sigma=\widehat D-(\widehat D-\sigma)\in T$,
+and
+\[
+  \partial_1=\frac{4x_2^2}{z_0^2}\,V+(z_0+2x_1x_2)\,\sigma,\qquad
+  \partial_2=-\frac1{z_0}\Bigl(1-\frac{2x_1x_2}{z_0}\Bigr)V+x_1^2\,\sigma
+\]
+(the determinant of the coefficients of $V,\sigma$ in terms of $\partial_1,\partial_2$ is $1$).
+
+Let $E'=\sum_iu_i\DD_\varphi$. It is a right $\DD_\varphi$-space of dimension at most $2d$,
+contains $1$, and $TE'=\sum_iu_iR\,\DD_\varphi=E'$. Every element of $\DD$ is $e^{-1}e'$ with
+$e,e'\in A_2\subset T$, so $E'=\DD$ by Lemma~\ref{lem:span}. The left index is treated in the same
+way with a left spanning set $(u_i')$ of $E_1$ over $F_1$: since $\widehat De=e\widehat D+\delta(e)$,
+also $T=\{\sum_k\widehat D^ke_k:e_k\in E_1\}$, hence $T=\sum_iRu_i'$, and $E''=\sum_i\DD_\varphi u_i'$
+satisfies $E''T=E''$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:I} and Corollary~\ref{cor:noneq}]
+The lower bound is \cite[Proposition~7.11]{M1}, the upper bound is
+Proposition~\ref{prop:upper}. The corollary follows because the indices are invariant under
+composition with automorphisms.
+\end{proof}
+
+\begin{proposition}[Classical degree, Airy type]\label{prop:degI}
+Give $x_1,x_2,\partial_1,\partial_2$ the degrees $-1,1,4,2$, and let
+$\Phi=(f,\lambda_0b_c,D_c,a_c)\colon\mathbb A^4\to\mathbb A^4$ be the map of leading symbols of
+$(f,\lambda_0b,\widehat D,a)$. Then $\Phi$ has constant Poisson brackets and degree $2d$.
+\end{proposition}
+\begin{proof}
+This is contained in the proof of \cite[Proposition~7.11]{M1}: $\Phi$ is the specialization at
+$\hbar_0=0$ of a homomorphism of graded algebras whose specialization at $\hbar_0=1$ is
+$\varphi$; with $\nu$ the symbol of $V$ one has
+$K(x_1,x_2,y_1,y_2)=K(f,Z,\nu)(D_c)$ with $D_c$ transcendental over $K(f,Z,\nu)$, and
+$[K(f,Z,\nu):K(f,a_c,b_c)]=[L(p_c,w_c):L(p_c,q_c)]=2d$, where
+$w_cq_c=g(p_c-w_c^2)+2w_c\int_0^{w_c}g'(p_c-x^2)\,dx$ is a polynomial of degree $2d$ in $w_c$
+with nonzero constant term $g(p_c)$.
+\end{proof}
+
+\section{Legendrian type}\label{sec:leg}
+
+We use the notation of \cite{M3}. Thus $\omega$ is a nondegenerate alternating form on $K^4$,
+$\gamma\in K[c]^4$ satisfies $\omega(\gamma,\gamma')=0$,
+$\Lambda=\omega(\gamma',\gamma'')\ne0$ and the immersion condition (C2), $m\in K[c]$,
+$f_y(c)=\omega(\gamma(c),y)-m(c)$; $y_*,E\in K[c]^4$ and $\rho_0,\dots,\rho_3\in K[c]$ are as in
+\cite[Section~2]{M3}, $Y_0=y_*+\tau E-(\rho_2+\frac12\rho_3\tau)\gamma$ and
+$Y_1=\gamma'-(\rho_0/\tau+\rho_1)\gamma$. In the ring $\cD$ of differential operators of
+$K[\tau^{\pm1},c]$,
+\[
+  \widehat Y=\partial_\tau\frac{\Lambda\gamma}{2\tau}\partial_\tau
+  +\tfrac12\bigl(Y_1\partial_\tau+\partial_\tau Y_1\bigr)-\frac{\gamma}{\tau}\,\partial_c
+  -\frac{\gamma'}{2\tau}+Y_0+\frac{3\Lambda\gamma}{8\tau^3}\ \in\cD^4
+\]
+has constant commutators $[\widehat Y_i,\widehat Y_{i'}]=\{y_i,y_{i'}\}$, forming a nondegenerate
+matrix \cite[Proposition~3.1]{M3}. Let $B_0=K\langle\widehat Y_0,\dots,\widehat Y_3\rangle
+\cong A_2$ and $\DD_0=\Frac(B_0)\subset\Frac(\cD)$.
+
+Let $N=\deg\gamma$ be the largest degree of a component of $\gamma$, and write
+$\gamma=\sum_{k\le N}c^k\gamma_k$ with $\gamma_k\in K^4$, $\gamma_N\ne0$. For $u\in K[c]^4$,
+$u=\sum_kc^ku_k$, put
+\[
+  \omega(u,\widehat Y)=\sum_kc^k\,\omega(u_k,\widehat Y),\qquad
+  \omega(u,\widehat Y)^{\rm r}=\sum_k\omega(u_k,\widehat Y)\,c^k ,
+\]
+where $\omega(v,\widehat Y)\in B_0$ for $v\in K^4$ is the corresponding $K$-linear combination
+of the $\widehat Y_i$. By (C2) there is $G\in K[c]^4$ with $\omega(\gamma,G)=1$,
+$\omega(\gamma',G)=0$.
+
+\begin{proposition}\label{prop:P}
+In $\cD$:
+\begin{align}
+  \omega(\gamma,\widehat Y)&=m(c), \label{eq:P1}\\
+  \omega(\gamma',\widehat Y)&=m'(c)+\tau, \label{eq:P2}\\
+  \omega(\gamma'',\widehat Y)&=-\Lambda\,\partial_\tau+\frac{\Lambda}{2\tau}+\omega(\gamma'',Y_0),
+  \label{eq:P3}\\
+  \omega(G,\widehat Y)&=-\partial_\tau\frac{\Lambda}{2\tau}\partial_\tau
+  +\tfrac12(\varsigma\partial_\tau+\partial_\tau\varsigma)+\frac1\tau\partial_c+\omega(G,Y_0)
+  -\frac{3\Lambda}{8\tau^3},\qquad\varsigma=\frac{\rho_0}{\tau}+\rho_1 . \label{eq:P4}
+\end{align}
+The same identities hold for $\omega(u,\widehat Y)^{\rm r}$, $u=\gamma,\gamma',\gamma'',G$, with
+the term $-\omega(u',\gamma)/\tau$ added on the right; this term is $0$ for
+$u=\gamma,\gamma',G$ and $-\Lambda/\tau$ for $u=\gamma''$.
+\end{proposition}
+Identities \eqref{eq:P1} and \eqref{eq:P2} are the classical equations $f_y(c)=0$ and
+$\tau=f_y'(c)$, with $c$ written on the left.
+\begin{proof}
+Functions of $c$ commute with $\tau$ and $\partial_\tau$, so for $u\in K[c]^4$
+\begin{align*}
+  \omega(u,\widehat Y)={}&\partial_\tau\frac{\Lambda\,\omega(u,\gamma)}{2\tau}\partial_\tau
+  +\tfrac12\bigl(\omega(u,Y_1)\partial_\tau+\partial_\tau\omega(u,Y_1)\bigr)
+  -\frac{\omega(u,\gamma)}{\tau}\partial_c\\
+  &-\frac{\omega(u,\gamma')}{2\tau}+\omega(u,Y_0)+\frac{3\Lambda\,\omega(u,\gamma)}{8\tau^3}.
+\end{align*}
+Now use $\omega(\gamma,\gamma)=\omega(\gamma,\gamma')=\omega(\gamma,\gamma'')=0$,
+$\omega(\gamma'',\gamma')=-\Lambda$, and the defining relations of $y_*$, $E$, $G$:
+$\omega(\gamma,Y_1)=\omega(\gamma',Y_1)=0$, $\omega(\gamma'',Y_1)=-\Lambda$,
+$\omega(G,Y_1)=\varsigma$, $\omega(\gamma,Y_0)=m$, $\omega(\gamma',Y_0)=m'+\tau$. When the
+functions of $c$ are written on the right, the only change comes from the term
+$-(\gamma/\tau)\partial_c$ and equals $-\omega(u',\gamma)/\tau$; here
+$\omega(\gamma',\gamma)=\omega(\gamma'',\gamma)=0$, $\omega(\gamma''',\gamma)=\Lambda$ and
+$\omega(G',\gamma)=-\omega(G,\gamma')=0$.
+\end{proof}
+
+\begin{proposition}\label{prop:upperII}
+Assume $\deg m\le N$. Then
+$\Frac(\cD)=\sum_{k<N}c^k\DD_0=\sum_{k<N}\DD_0c^k$.
+\end{proposition}
+\begin{proof}
+Let $M=\sum_{k<N}c^k\DD_0$, a right $\DD_0$-space. Put $\beta_k=\omega(\gamma_k,\widehat Y)\in B_0$
+and $m=\sum_{k\le N}m_kc^k$.
+
+(a) By \eqref{eq:P1}, $c^N(\beta_N-m_N)=\sum_{k<N}c^k(m_k-\beta_k)$. The elements
+$1,\widehat Y_0,\dots,\widehat Y_3$ are linearly independent over $K$ (a linear combination of
+the $\widehat Y_i$ that is a scalar commutes with all $\widehat Y_i$, and the matrix of
+commutators is nondegenerate), so $\beta_N-m_N\ne0$. Hence $c^N\in M$ and $cM\subset M$.
+
+(b) By \eqref{eq:P2}, $\tau=\sum_kkc^{k-1}\beta_k-m'(c)\in M$. As $\tau$ commutes with $c$,
+$\tau c^k\phi=c^k\tau\phi\in M$ for $\phi\in\DD_0$; so $\tau M\subset M$.
+
+(c) $M$ has finite dimension and is stable under left multiplication by $K[c,\tau]$; nonzero
+elements of $K[c,\tau]$ act injectively, hence bijectively. So $\tau^{-1}M\subset M$ and
+$\Lambda(c)^{-1}M\subset M$.
+
+(d) By \eqref{eq:P3}, $\Lambda\partial_\tau\in M$: the left side of \eqref{eq:P3} is
+$\sum_kk(k-1)c^{k-2}\beta_k$, and the remaining terms are elements of $K[c,\tau^{\pm1}]$. Hence
+$\partial_\tau\in M$, and as $\partial_\tau$ commutes with $c$, $\partial_\tau M\subset M$.
+
+(e) By \eqref{eq:P4}, $\tau^{-1}\partial_c\in M$: $\omega(G,\widehat Y)\in\sum_kc^kB_0\subset M$,
+and the other terms are elements of the ring generated by $c,\tau^{\pm1},\partial_\tau$, which
+maps $1\in M$ into $M$. Hence $\partial_c\in M$, and
+$\partial_cc^k\phi=c^k\partial_c\phi+kc^{k-1}\phi$ gives $\partial_cM\subset M$.
+
+(f) So $M$ is stable under left multiplication by $\cD$ and contains $1$; by
+Lemma~\ref{lem:span}, $M=\Frac(\cD)$.
+
+For $M'=\sum_{k<N}\DD_0c^k$ the argument is the same with the identities for
+$\omega(u,\widehat Y)^{\rm r}$ and right multiplications; the additional term $-\Lambda/\tau$ in
+the analogue of \eqref{eq:P3} lies in $K[c,\tau^{\pm1}]$.
+\end{proof}
+
+\begin{proposition}\label{prop:lowerII}
+The elements $1,c,\dots,c^{N-1}$ are right and left linearly independent over $\DD_0$.
+\end{proposition}
+\begin{proof}
+Give the monomials $\tau^ic^k\partial_\tau^r\partial_c^t$ ($i\in\mathbb Z$) of $\cD$ the weight
+$i+r+2t$. A commutator lowers the weight by $2$, each element of $\cD$ is a finite sum of
+monomials, and the associated graded ring is the domain $K[\tau^{\pm1},c,a,\xi_c]$, where $a$ and
+$\xi_c$ are the symbols of $\partial_\tau$ and $\partial_c$. So every nonzero element has a
+leading symbol, and leading symbols are multiplicative. The six terms of $\widehat Y$ have
+weights at most $1$, and the part of weight $1$ is, with $\Pi=-\xi_c$,
+\[
+  \bar y=\tau E+a\,\gamma'+\bar b\,\gamma,\qquad
+  \bar b=\frac1\tau\Bigl(\Pi+\tfrac12\Lambda a^2-\rho_1\tau a-\tfrac12\rho_3\tau^2\Bigr).
+\]
+We have $K(\tau,c,a,\xi_c)=K(\tau,c,a,\bar b)$, and
+$\omega(\gamma,\bar y)=0$, $\omega(\gamma',\bar y)=\tau$, $\omega(\bar y,E)=a$,
+$\omega(G,\bar y)=\tau\omega(G,E)-\bar b$. Hence $K(\tau,c,a,\bar b)=K(\bar y)(c)$; in particular
+the four components of $\bar y$ are algebraically independent over $K$. The element $c$ is a root
+of $\sum_i\bar y_iv_i(T)\in K[\bar y][T]$, where $v_i(c)$ are the components of the linear form
+$\omega(\gamma(c),\cdot)$. This polynomial has degree $N$ in $T$, is linear in $\bar y$, and
+$\gcd(v_i)=1$ by (C2); so it is irreducible in $K[\bar y,T]$, and by Gauss's lemma in
+$K(\bar y)[T]$. Therefore $1,c,\dots,c^{N-1}$ are linearly independent over $K(\bar y)$.
+
+Let $e\in B_0$, $e\ne0$. Write $e=X(\widehat Y)$ with $X\in A_2$, written as a sum of ordered
+monomials in the generators, and let $\bar X$ be the form of highest total degree of $X$ (for the Bernstein filtration, in which a commutator lowers the
+degree by $2$). Then the component of weight $\deg X$ of $e$ is $\bar X(\bar y)$, which is not
+zero. So the leading symbol of $e$ lies in $K[\bar y]$.
+
+Suppose $\sum_{k<N}c^ke_k=0$ with $e_k\in\DD_0$ not all zero. Multiplying by a common right
+denominator we may assume $e_k\in B_0$. Let $I$ be the set of indices for which the weight of
+$e_k$ is largest. Taking the component of that weight gives $\sum_{k\in I}c^k\,\bar e_k=0$ with
+nonzero $\bar e_k\in K[\bar y]$, a contradiction. Left independence is proved in the same way
+with $\sum_ke_kc^k$.
+\end{proof}
+
+Now fix $n\ge1$, $j\ge0$, $R$ as in \cite{M3} and assume (H). Then $\cD\subset A_2[x^{-1}]$ via
+$\tau=x^{-n}$, $c=x^jq+1/x+R(x)$, $\partial_c=x^{-j}\partial_q$,
+$\partial_\tau=-x^{n-j-1}\mathcal V/n$ with $\mathcal V=x^{j+2}\partial_x+w\,\partial_q$, and the
+endomorphism of \cite[Theorem~3.2]{M3} sends the generators (after a linear change) to the
+components of $\widehat\Phi=T_\theta(\widehat Y)$, where $T_\theta$ is an automorphism of
+$A_2[x^{-1}]$.
+
+\begin{proposition}\label{prop:x}
+We have $x\cD=\cD x$ and
+\[
+  A_2[x^{-1}]=\bigoplus_{i<n}x^i\cD,\qquad
+  \DD=\bigoplus_{i<n}x^i\Frac(\cD)=\bigoplus_{i<n}\Frac(\cD)x^i .
+\]
+\end{proposition}
+\begin{proof}
+$x$ commutes with $c$, $\tau$ and $\partial_c$, and
+$\partial_\tau x=x(\partial_\tau-\tau^{-1}/n)$; also $x^n=\tau^{-1}$. So $x\cD=\cD x$ and
+$S_0=\sum_{i<n}x^i\cD$ is a subring of $A_2[x^{-1}]$. It contains $x^{-1}=x^{n-1}\tau$,
+$q=x^{-j}(c-x^{-1}-R(x))$, $\partial_q=x^j\partial_c$ and
+$\partial_x=-x^{-j-2}(nx^{-(n-j-1)}\partial_\tau+w\,\partial_q)$, so $S_0=A_2[x^{-1}]$.
+Conjugation by $x$ is an automorphism of $\cD$ and extends to $\Frac(\cD)$; hence
+$S=\sum_{i<n}x^i\Frac(\cD)$ is a subring of $\DD$ containing $A_2[x^{-1}]$. It is a domain of
+finite dimension over the division ring $\Frac(\cD)$, hence a division ring, and $S=\DD$.
+
+For directness we may enlarge $K$ so that it contains a primitive $n$-th root of unity $\zeta$
+(independence over the larger field implies independence over $K$). The automorphism
+$\sigma_0$ of $A_2[x^{-1}]$ of \cite[proof of Theorem~3.3]{M3} fixes $\cD$ elementwise and sends
+$x$ to $\zeta x$; it extends to $\DD$. Applying its powers to a relation $\sum_ix^id_i=0$,
+$d_i\in\Frac(\cD)$, and using the Vandermonde determinant gives $d_i=0$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:II}]
+The automorphism $T_\theta$ extends to $\DD$ and maps $\DD_0$ onto
+\[
+  \DD_\varphi=\Frac\bigl(K\langle\widehat\Phi_0,\dots,\widehat\Phi_3\rangle\bigr),
+\]
+so the indices of $\varphi$ are the left and
+right dimensions of $\DD$ over $\DD_0$. By Propositions \ref{prop:upperII} and
+\ref{prop:lowerII}, $\Frac(\cD)$ has dimension $N$ over $\DD_0$ on both sides, and by
+Proposition~\ref{prop:x}, $\DD$ has dimension $n$ over $\Frac(\cD)$ on both sides. Under (C1),
+$N=n+2$ and $\deg m=n+1$ \cite[Section~4]{M3}.
+\end{proof}
+
+\begin{proposition}[Classical degree, Legendrian type]\label{prop:degII}
+Assume \textup{(H)} and $\deg m\le N$. The polynomial map $\Phi\colon\mathbb A^4\to\mathbb A^4$ of
+\cite[(6)]{M3} has degree $nN$.
+\end{proposition}
+\begin{proof}
+The function field of the source is $K(x,c,a,b)$, of degree $n$ over $K(\tau,c,a,b)$,
+$\tau=x^{-n}$. By \cite[(2)]{M3}, $K(\tau,c,a,b)=K(y)(c)$, and $c$ is a root of
+$f_y(T)=\sum_iy_iv_i(T)-m(T)$. Since $\deg m\le N$ and the coefficient of $T^N$ is
+$\sum_iy_iv_{i,N}-m_N\ne0$, it has degree $N$ in $T$. It has degree one in $y$, so a factorization
+in $K[y,T]$ has a factor of degree zero in $y$, which divides all $v_i$ and is a unit because
+$\gcd(v_i)=1$; by Gauss's lemma $f_y$ is irreducible over $K(y)$.
+\end{proof}
+
+Theorem~\ref{thm:deg} is Propositions \ref{prop:degI} and \ref{prop:degII} together with
+Theorems \ref{thm:I} and \ref{thm:II}.
+
+\begin{remark}
+In both families the basis of the classical field extension consists of monomials in the
+variables that are eliminated when the classical map is inverted ($s^iw^k$ with $i<d$, $k<2$;
+$x^ic^k$ with $i<n$, $k<N$), and the corresponding monomials in the operators
+($\rho(\alpha(s))^i\rho(\widetilde W)^k$, respectively $x^ic^k$) form a basis of the large division
+ring over the small one. We do not know a general statement of which Theorems
+\ref{thm:I} and \ref{thm:II} are special cases.
+\end{remark}
+
+\section{Computations}\label{sec:checks}
+The identities $[P,Q]=\hbar$, \eqref{eq:I2} and \eqref{eq:I3}, and the coefficient
+$-a_d/(2d-1)$, were checked by exact arithmetic in $\Q[\hbar][z^{\pm1}]\langle s\rangle$ for nine
+polynomials $g$ of degrees $1$ to $4$, and with symbolic coefficients of $g$ for $d\le4$. The
+identities of Proposition~\ref{prop:P}, in both orderings, were checked as identities of
+differential operators applied to a general function for curves with $(n,\deg\gamma)=(3,5)$,
+$(4,6)$, $(5,7)$, including one with $j=1$ and one with $\deg m=\deg\gamma$; for these curves
+the leading symbol $\bar y$ and the irreducibility of $f_y$ were also checked, and at one
+rational point $y$ the polynomial $f_y$ was found to have $\deg\gamma$ distinct roots with
+$f_y'\ne0$ (numerically), which gives $n\deg\gamma$ ($15$, $24$, $35$) points in the fibre. No computation
+was made in $A_2$ itself: Propositions \ref{prop:upper} and \ref{prop:x} are proved by hand only.
+
+\begin{thebibliography}{9}
+\bibitem{Ki} D.~Kiselev, \emph{A proper self-embedding of the second Weyl algebra}, preprint,
+6 December 2026, \href{https://doi.org/10.5281/zenodo.24897505}{doi:10.5281/zenodo.24897505}.
+\bibitem{M1} A.~Maeda, \emph{Counterexamples to the Dixmier conjecture for the second Weyl
+algebra of arbitrarily large index}, preprint, 19 December 2026, Hexagon 2612.04191,
+\href{https://doi.org/10.5281/zenodo.25404464}{doi:10.5281/zenodo.25404464}.
+\bibitem{M3} A.~Maeda, \emph{Non-surjective endomorphisms of the second Weyl algebra from
+rational Legendrian curves: quantization and existence}, preprint, 19 December 2026,
+\href{https://doi.org/10.5281/zenodo.25408765}{doi:10.5281/zenodo.25408765}.
+\bibitem{Pe} S.~Petkov, \emph{Minimal quadratic-momentum counterexamples to the two-dimensional
+Dixmier conjecture, four-variable Jacobian conjecture, and Poisson conjecture with full Lean~4
+kernel verification}, preprint, December 2026, Hexagon 2612.01605v1.
+\end{thebibliography}
+
+\end{document}

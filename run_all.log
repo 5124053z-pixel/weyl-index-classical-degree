@@ -1,0 +1,28 @@
+d=1 g=['0', '1'] | [P,Q]-hbar: 0 terms | I2 residual: 0 terms | I3 residual: 0 terms | s^d coefficient -1 (expected -1)
+d=1 g=['2/3', '-5/7'] | [P,Q]-hbar: 0 terms | I2 residual: 0 terms | I3 residual: 0 terms | s^d coefficient 5/7 (expected 5/7)
+d=2 g=['0', '1', '3'] | [P,Q]-hbar: 0 terms | I2 residual: 0 terms | I3 residual: 0 terms | s^d coefficient -1 (expected -1)
+d=2 g=['1/2', '-3', '5/4'] | [P,Q]-hbar: 0 terms | I2 residual: 0 terms | I3 residual: 0 terms | s^d coefficient -5/12 (expected -5/12)
+d=3 g=['0', '1', '0', '-5'] | [P,Q]-hbar: 0 terms | I2 residual: 0 terms | I3 residual: 0 terms | s^d coefficient 1 (expected 1)
+d=3 g=['0', '1', '1', '-10/3'] | [P,Q]-hbar: 0 terms | I2 residual: 0 terms | I3 residual: 0 terms | s^d coefficient 2/3 (expected 2/3)
+d=3 g=['7', '-2/5', '3', '11/6'] | [P,Q]-hbar: 0 terms | I2 residual: 0 terms | I3 residual: 0 terms | s^d coefficient -11/30 (expected -11/30)
+d=4 g=['0', '1', '0', '0', '7'] | [P,Q]-hbar: 0 terms | I2 residual: 0 terms | I3 residual: 0 terms | s^d coefficient -1 (expected -1)
+d=4 g=['1', '2', '-3', '1/2', '-4/9'] | [P,Q]-hbar: 0 terms | I2 residual: 0 terms | I3 residual: 0 terms | s^d coefficient 4/63 (expected 4/63)
+ALL OK: True
+model n3 | n = 3 | deg gamma = 5 | deg Lam = 2
+  (P1) left: True | (R1) right: True
+  (P2) left: True | (R2) right: True
+  (P3) left: True | (R3) right: True
+  (P4) left: True | (R4) right: True
+  omega(gam, G) = 1  omega(gam', G) = 0  omega(gam'', gam) = 0  omega(gam''', gam) - Lam = 0
+model n4odd | n = 4 | deg gamma = 6 | deg Lam = 4
+  (P1) left: True | (R1) right: True
+  (P2) left: True | (R2) right: True
+  (P3) left: True | (R3) right: True
+  (P4) left: True | (R4) right: True
+  omega(gam, G) = 1  omega(gam', G) = 0  omega(gam'', gam) = 0  omega(gam''', gam) - Lam = 0
+model n5a | n = 5 | deg gamma = 7 | deg Lam = 4
+  (P1) left: True | (R1) right: True
+  (P2) left: True | (R2) right: True
+  (P3) left: True | (R3) right: True
+  (P4) left: True | (R4) right: True
+  omega(gam, G) = 1  omega(gam', G) = 0  omega(gam'', gam) = 0  omega(gam''', gam) - Lam = 0
