@@ -2,6 +2,8 @@
 
 Paper and verification scripts.
 
+Archived on Zenodo: [doi:10.5281/zenodo.25416465](https://doi.org/10.5281/zenodo.25416465) (all versions).
+
 For an injective endomorphism `φ` of the second Weyl algebra `A_2` over a field of characteristic
 zero, the division ring of fractions of `A_2` is a left and a right vector space over that of
 `φ(A_2)`; the two dimensions are the left and the right index of `φ`. The paper determines the
